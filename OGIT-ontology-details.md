@@ -46,7 +46,7 @@ Defining an _attribute_ in the OGIT ontology will require a Turtle fragment like
 .
 ```
 
-In this example for an attribute called _color_, its unique id is denoted by the URI in the first line. Each following
+In this example for an attribute called _color_, its unique id is denoted by the URI in the first line that does not start with @prefix. Each following
 line specifies more information about the element:
 
 | Parameter | Description |
