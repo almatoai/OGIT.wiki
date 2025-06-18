@@ -1,7 +1,6 @@
 # Real life use case examples
 
 Here we present some real life use cases based on the OGIT ontology.
-[comment]: # (arago prefix is used, but neither introduced nor explained)
 
 ### Use case 1: Ticket Statistics
 
