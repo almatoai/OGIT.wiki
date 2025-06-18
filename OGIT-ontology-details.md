@@ -154,7 +154,7 @@ Each ontology element has a unique URI. Each URI consists of three parts:
 http://www.purl.org/<namespace>/<short name of ontology element>
 ```
 
-Guidelines for all OGIT elements including NTOs can be found [here] (../tree/master/SGO/format/README.md).
+Guidelines for all OGIT elements including NTOs can be found [here](../tree/master/SGO/format/README.md).
 
 ### Free attributes
 
